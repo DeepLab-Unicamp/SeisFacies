@@ -1,0 +1,62 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+
+# Local credentials and machine-specific configuration
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.json
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Attribute caches, intermediate arrays and saved models
+_seisfacies_cache/
+*.mmap
+*.partial_*
+*.npy
+*.npz
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.keras
+
+# Field seismic and well data
+*.sgy
+*.SGY
+*.segy
+*.SEGY
+*.su
+*.las
+*.LAS
+/data/
+/datasets/
+
+# Generated outputs
+/outputs/
+/results/
+/logs/
+*.log
+.coverage
+htmlcov/
+
+# Supplied synthetic regression fixtures
+!/sample_data/demo_classes_0_1600.sgy
+!/sample_data/demo_classes_4000_5600_v24.sgy
+!/sample_data/legacy_v2_3/synthetic_seismic.sgy
+!/sample_data/legacy_v2_3/synthetic_reference.npz

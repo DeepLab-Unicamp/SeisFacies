@@ -1,0 +1,1 @@
+SeisFacies v2.7 - 17/12/2026 - SeisFacies + atributos de fase/derivada e correção do seletor externo
