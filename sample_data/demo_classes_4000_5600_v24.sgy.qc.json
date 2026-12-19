@@ -1,0 +1,48 @@
+{
+  "version": "2.4",
+  "status": "PASS",
+  "source": "/mnt/data/SeisFacies_v2_4/sample_data/demo_classes_0_1600.sgy",
+  "output": "/mnt/data/SeisFacies_v2_4/sample_data/demo_classes_4000_5600_v24.sgy",
+  "description": "Repair existing classes; legacy",
+  "domain": "depth",
+  "unit": "m",
+  "vertical_start": 4000.0,
+  "vertical_end": 5600.0,
+  "vertical_step": 2.0,
+  "sample_count": 801,
+  "trace_count": 15,
+  "sample_format": 5,
+  "byte_order": "big",
+  "interval_encoding": "legacy_x1000",
+  "raw_interval": 2000,
+  "first_sample_header_value": 4000,
+  "nclasses": 6,
+  "class_encoding": "0=unclassified;1..K=classes",
+  "class_counts": [
+    60,
+    1998,
+    1987,
+    1998,
+    1987,
+    1998,
+    1987
+  ],
+  "minimum": 0.0,
+  "maximum": 6.0,
+  "classified_vertical_min": 4000.0,
+  "classified_vertical_max": 5600.0,
+  "loaded_sample_window": null,
+  "trace_headers_changed": 15,
+  "checks": [
+    "all samples match expected result",
+    "all trace headers checked",
+    "nonvertical bytes unchanged",
+    "textual headers unchanged",
+    "physical origin/spacing/end verified"
+  ],
+  "allowed_header_changes": [
+    "binary interval/ns/format/fixed flag",
+    "trace DELRT numeric origin 109–110, ns 115–116, interval 117–118"
+  ],
+  "caveat": "Depth/m and physical dz must be specified at import. Numeric depth origin in DELRT is a project convention; visualization in HRS/Petrel is not tested by this QC."
+}
